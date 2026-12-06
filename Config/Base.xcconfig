@@ -1,0 +1,8 @@
+// Default open-source signing & bundle identifier configuration.
+// To override locally for device builds or App Store distribution, copy
+// `Local.xcconfig.example` to `Local.xcconfig` (gitignored).
+
+DEVELOPMENT_TEAM =
+APP_BUNDLE_IDENTIFIER = com.example.OnlyCalendar
+
+#include? "Local.xcconfig"

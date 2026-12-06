@@ -1,0 +1,5 @@
+// Copy this file to `Local.xcconfig` (ignored by Git) to configure
+// your own Apple Developer Team ID and Bundle Identifier.
+
+DEVELOPMENT_TEAM = YOUR_APPLE_TEAM_ID
+APP_BUNDLE_IDENTIFIER = com.yourname.OnlyCalendar
